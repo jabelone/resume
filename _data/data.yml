@@ -1,189 +1,114 @@
-#
-# Be aware that even a small syntax error here can lead to failures in output.
-#
-
 sidebar:
-    about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
-    education: True # set to False if you want education in main section instead of in sidebar
+    about: False
+    education: False # set to False if you want education in main section instead of in sidebar
 
     # Profile information
-    name: Alan Doe
+    name: Jaimyn Mayer
     tagline: Full Stack Developer
-    avatar: profile.png  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+    avatar: profile.jpg  # file to use from /assets/images/
 
     # Sidebar links
-    email: hello@webjeda.com
-    phone: 012 345 6789
-    website: blog.webjeda.com #do not add http://
-    linkedin: alandoe
-    github: sharu725
+    email: hello@jaimyn.com.au
+    website: jaimyn.com.au
+    linkedin: jaimynmayer
+    github: jabelone
     gitlab:
     bitbucket:
-    twitter: '@webjeda'
-    stack-overflow: # Number/Username, e.g. 123456/alandoe
+    twitter:
+    stack-overflow: 2260865/jabelone
     codewars:
-    goodreads: # Number-Username, e.g. 123456-alandoe
+    goodreads:
 
     languages:
       - idiom: English
         level: Native
 
-      - idiom: French
-        level: Professional
-
-      - idiom: Spanish
-        level: Professional
-
     interests:
-      - item: Climbing
-        link:
+      - item: Embedded Electronics
+        link: https://jaimyn.com.au/
 
-      - item: Snowboarding
-        link:
+      - item: Drones
+        link: https://jaimyn.com.au/
 
-      - item: Cooking
-        link:
+      - item: Baking
 
 career-profile:
-    title: Career Profile
+    title: Summary
     summary: |
-      Summarise your career here lorem ipsum dolor sit amet, consectetuer
-      adipiscing elit. You can [download this free resume/CV template here]().
-      Aenean commodo ligula eget dolor aenean massa. Cum sociis natoque
-      penatibus et magnis dis parturient montes, nascetur ridiculus mus.
-      Donec quam felis, ultricies nec, pellentesque eu.
-      Second paragraph if required.
+      I'm passionate about building good software, Linux, electronics, robotics, and remote control aircraft (drones).
+      I am current a software engineer at [My Parcel Locker](https://myparcellocker.com/) and was previously the head of software engineering at a startup.
+      I am nearly finished my bachelors degree in computer science at the Queensland University of Technology and have
+      experience as one of the core infrastructure managers at [Hackerspace Brisbane](https://hsbne.org/). In the past
+      I've also interned at a local fintech startup where I reverse engineered internet banking websites.
 education:
-    - degree: MSc in Computer Science
-      university: University of London
-      time: 2011 - 2012
+    - degree: Bachelor IT (Computer Science)
+      university: Queensland University of Technology
+      time: 2016 - Current
       details: |
-        Describe your study here lorem ipsum dolor sit amet, consectetuer
-        adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-        sociis natoque penatibus et magnis dis parturient montes, nascetur
-        ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-        pretium quis, sem.
-          - Bullet point
-          - Bullet point
-    - degree: BSc in Applied Mathematics
-      university: Bristol University
-      time: 2007 - 2011
-      details: |
-        Describe your study here lorem ipsum dolor sit amet, consectetuer
-        adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum
-        sociis natoque penatibus et magnis dis parturient montes, nascetur
-        ridiculus mus. Donec quam felis, ultricies nec, pellentesque eu,
-        pretium quis, sem.
-          - Bullet point
-          - Bullet point
+          - Major in Computer Science
+          - Minor in Mobile Application Development
+          - Minor in Law
 experiences:
-    - role: Lead Developer
-      time: 2015 - Present
-      company: Startup Hubs, San Francisco
+    - role: Software Engineer
+      time: 2020 - Present
+      company: My Parcel Locker, Brisbane
       details: |
-        Describe your role here lorem ipsum dolor sit amet, consectetuer
-        adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-        Cum sociis natoque penatibus et magnis dis parturient montes,
-        nascetur ridiculus mus. Donec quam felis, ultricies nec,
-        pellentesque eu, pretium quis, sem. Nulla consequat massa quis
-        enim. Donec pede justo. Sed ut perspiciatis unde omnis iste natus
-        error sit voluptatem accusantium doloremque laudantium, totam rem
-        aperiam, eaque ipsa quae ab illo inventore veritatis et quasi
-        architecto beatae vitae dicta sunt explicabo.
-          - Bullet point
-          - Bullet point
-    - role: Senior Software Engineer
-      time: 2014 - 2015
-      company: Google, London
+        I am part of the software engineering team responsible for developing our management portal,
+        kiosk interface and back-end systems to support our various parcel locker products. 
+          - Vue.js
+          - Node.js
+          - Electron
+          - HTML & CSS
+          - Google Cloud Platform
+          - Webpack and Babel
+          - Dev Ops
+          - Docker
+    - role: Head of Software Engineering
+      time: 2018 - 2020
+      company: National Drones, Brisbane
       details: |
-        Describe your role here lorem ipsum dolor sit amet, consectetuer
-        adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-        Cum sociis natoque penatibus et magnis dis parturient montes,
-        nascetur ridiculus mus. Donec quam felis, ultricies nec,
-        pellentesque eu, pretium quis, sem.
-          - Bullet point
-          - Bullet point
-    - role: UI Developer
-      time: 2012 - 2014
-      company: Amazon, London
+        I was in charge of managing our software engineering department. I wrote code, managed dev ops,
+        architected new features and led the software team for National Drones' online data visualisation platform.
+          - Python 3  
+          - Django
+          - Vue.js
+          - HTML & CSS
+          - Javascript
+          - AWS
+          - Webpack and Babel
+          - Dev Ops
+          - Docker
+    - role: Junior Software Developer
+      time: 2017 - 2017
+      company: Fabric Corp, Brisbane
       details: |
-        Describe your role here lorem ipsum dolor sit amet, consectetuer
-        adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa.
-        Cum sociis natoque penatibus et magnis dis parturient montes,
-        nascetur ridiculus mus. Donec quam felis, ultricies nec,
-        pellentesque eu, pretium quis, sem.
-          - Bullet point
-          - Bullet point
+        I reverse engineered online banking platforms to automatically scrape and process data. 
+          - Node.js
+          - Burpsuite
 projects:
     title: Projects
     intro: >
-      You can list your side projects or open source libraries in this
-      section. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-      Vestibulum et ligula in nunc bibendum fringilla a eu lectus.
+      I'm passionate about open source software and love contributing to the community. You can find various projects
+      of mine listed here.
     assignments:
-      - title: Velocity
-        link: "#hook"
-        tagline: "A responsive website template designed to help startups promote, market and sell their products."
+      - title: Member Matters
+        link: "https://membermatters.org/"
+        tagline: |
+          As part of my volunteer work with HSBNE Inc, I developed a custom (open source) membership portal. 
+          This is currently responsible for managing our 100+ members, RFID access system, RFID machine interlock system,
+          membership invoices and payments, and our digital currency "Spacebucks" used for our vending machines.
 
-      - title: DevStudio
-        link: "#"
-        tagline: "A responsive website template designed to help web developers/designers market their services."
-
-      - title: Tempo
-        link: "#"
-        tagline: "A responsive website template designed to help startups promote their products or services and to attract users &amp; investors"
-
-      - title: Atom
-        link: "#"
-        tagline: "A comprehensive website template solution for startups/developers to market their mobile apps."
-
-      - title: Delta
-        link: "#"
-        tagline: "A responsive Bootstrap one page theme designed to help app developers promote their mobile apps"
-
-publications:
-    title: Publications
-    intro: |
-      You can list your publications in this section. Lorem ipsum dolor sit
-      amet, consectetur adipiscing elit. Vestibulum et ligula in nunc
-      bibendum fringilla a eu lectus.
-    papers:
-      - title: The Art of Computer Programming
-        link: "#"
-        authors: Donald E. Knuth
-        conference: Addison-Wesley, 1968
-
-      - title: "Genetic Programming III: Darwinian Invention &amp; Problem Solving"
-        link: "#"
-        authors: Koza, J.R., Andre, D., Bennett, F.H., Keane, M.A.
-        conference: "Morgan Kaufmann Publishers Inc., San Francisco, CA, USA, 1st edn. (1999)"
-
-      - title: A syntax directed compiler for Algol 60
-        link: "#"
-        authors: Edgar T. Irons
-        conference: "Comm. ACM 4 (1961), 51–55"
+      - title: Car Controller
+        link: "https://github.com/jabelone/car-controller"
+        tagline: "An arduino firmware for steering and motor control from a serial interface, complete with R/C control and emergency stop."
 
 skills:
-    title: Skills &amp; Proficiency
-
-    toolset:
-      - name: Python & Django
-        level: 98%
-
-      - name: Javascript & jQuery
-        level: 98%
-
-      - name: Angular
-        level: 98%
-
-      - name: HTML5 & CSS
-        level: 95%
-
-      - name: Ruby on Rails
-        level: 85%
-
-      - name: Sketch & Photoshop
-        level: 60%
+    title: Skills &amp; Proficiencies
+    proficient: |
+      Git, Linux, Python 3, Django, JavaScript (ES6), Vue.js, Vuetify, Docker, Dev Ops (AWS), HTML,
+      CSS, REST APIs, JSON, Chat Bots, 3D Printing, Drone Operations and Piloting
+    familiar: |
+      SQL, Arduino (C++), php, Jira, YouTrack, Reverse Engineering, Electronics and Robotics
 
 footer: >
-    Designed with <i class="fas fa-heart"></i> by <a href="http://themes.3rdwavemedia.com" target="_blank" rel="nofollow">Xiaoying Riley</a>
+    Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Design based on <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="nofollow">Orbit</a>.

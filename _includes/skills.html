@@ -11,20 +11,29 @@
   </h2>
 
   <div class="skillset">
-
-    {% for skill in skills.toolset %}
     <div class="item">
 
-      <h3 class="level-title">{{ skill.name }}</h3>
+      <span class="project-title">
+        Proficient
+      </span>
 
-      <div class="level-bar">
-        <div class="level-bar-inner" data-level="{{ skill.level }}">
-        </div>
-      </div><!--//level-bar-->
+      {% if skills.proficient %}
+      - <span class="project-tagline">{{ skills.proficient }}</span>
+      {% endif %}
 
-    </div><!--//item-->
-    {% endfor %}
+    </div>
 
+    <div class="item">
+
+      <span class="project-title">
+        Familiar
+      </span>
+
+      {% if skills.familiar %}
+      - <span class="project-tagline">{{ skills.familiar }}</span>
+      {% endif %}
+
+    </div>
   </div>
 
 </section><!--//skills-section-->
