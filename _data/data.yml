@@ -36,9 +36,9 @@ sidebar:
 career-profile:
   title: Summary
   summary: |
-    I'm currently studying a Bachelor of IT (major in Computer Science, minor in Law) at QUT and a senior software engineer at Smarte. 
+    I'm currently studying a Bachelor of IT (major in Computer Science, minor in Mobile Application Development and Minor in Law) at QUT and am a senior software engineer at <a target="_blank" href="https://www.smarte.com.au">Smarte</a>. 
     I'm passionate about building great software, electronics, and 3D printing. I love working on personal "side" projects and I'm an 
-    infrastructure maintainer at HSBNE Inc) - Australia's largest makerspace. In the past
+    infrastructure volunteer at HSBNE Inc) - Australia's largest makerspace. In the past
     I've also interned at a local fintech startup where I reverse engineered internet banking websites.
 education:
   - degree: Bachelor IT (Computer Science)
@@ -49,7 +49,7 @@ education:
       - Minor in Mobile Application Development
       - Minor in Law
 experiences:
-  - role: Software Engineer
+  - role: Senior Software Engineer
     time: 2020 - Present
     company: Smarte, Brisbane
     details: |
@@ -84,17 +84,9 @@ experiences:
       I reverse engineered online banking platforms to automatically scrape and process data. 
         - Node.js
         - Burpsuite
-  - role: President and Vice President
-    time: 2017 - 2019
-    company: Code Network, Brisbane
-    details: |
-      I helped organise one of Brisbane's largest tech clubs and was responsible for everything running smoothly.
-        - Ran hackathons
-        - Negotiated sponsorship deals
-        - Facilitated community engagement
-        - Ran workshops
+volunteering:
   - role: Treasurer and Infrastructure Leader
-    time: 2017 - 2019
+    time: 2017 - Current
     company: HSBNE Inc., Brisbane
     details: |
       I have previously been the association's appointed treasurer, and am currently the Infrastru maintainer responsible for developing our membership systems like our portal, access system, etc.
@@ -107,6 +99,15 @@ experiences:
         - HTML & CSS
         - Dev Ops
         - Docker
+  - role: President and Vice President
+    time: 2017 - 2019
+    company: Code Network, Brisbane
+    details: |
+      I helped organise one of Brisbane's largest tech clubs and was responsible for everything running smoothly.
+        - Ran hackathons
+        - Negotiated sponsorship deals
+        - Facilitated community engagement
+        - Ran workshops
 projects:
   title: Projects
   intro: >
@@ -127,10 +128,10 @@ projects:
 skills:
   title: Skills &amp; Proficiencies
   proficient: |
-    Git, Linux, Python 3, Django, JavaScript (ES6), Vue.js, Ionic's Capacitor, Vuetify, Quasar Framework, Docker, Dev Ops (AWS), HTML,
-    CSS, REST APIs, JSON, Chat Bots, 3D Printing, Drone Operations and Piloting
+    Git, Linux, Python 3, Django, JavaScript and Node.js, TypeScript, Vue.js, Vuetify, Quasar Framework, Docker, Dev Ops (AWS & GCP), HTML,
+    CSS, REST APIs, JSON, Chat Bots, 3D Printing, Basic Electronics Design
   familiar: |
-    SQL, Arduino (C++), php, Jira, YouTrack, Reverse Engineering, Electronics and Robotics
+    Electron, Ionic's Capacitor, SQL, Arduino (C++), php, Reverse Engineering, Robotics
 
 footer: >
   Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Design based on <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="nofollow">Orbit</a>.
