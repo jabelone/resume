@@ -1,114 +1,136 @@
 sidebar:
-    about: False
-    education: False # set to False if you want education in main section instead of in sidebar
+  about: False
+  education: False # set to False if you want education in main section instead of in sidebar
 
-    # Profile information
-    name: Jaimyn Mayer
-    tagline: Full Stack Developer
-    avatar: profile.jpg  # file to use from /assets/images/
+  # Profile information
+  name: Jaimyn Mayer
+  tagline: Full Stack Developer
+  avatar: profile.jpg # file to use from /assets/images/
 
-    # Sidebar links
-    email: hello@jaimyn.com.au
-    website: jaimyn.com.au
-    linkedin: jaimynmayer
-    github: jabelone
-    gitlab:
-    bitbucket:
-    twitter:
-    stack-overflow: 2260865/jabelone
-    codewars:
-    goodreads:
+  # Sidebar links
+  email: hello@jaimyn.dev
+  website: jaimyn.dev
+  linkedin: jaimynmayer
+  github: jabelone
+  gitlab:
+  bitbucket:
+  twitter:
+  stack-overflow: 2260865/jabelone
+  codewars:
+  goodreads:
 
-    languages:
-      - idiom: English
-        level: Native
+  languages:
+    - idiom: English
+      level: Native
 
-    interests:
-      - item: Embedded Electronics
-        link: https://jaimyn.com.au/
+  interests:
+    - item: Electronics
+      link: https://jaimyn.dev/
 
-      - item: Drones
-        link: https://jaimyn.com.au/
+    - item: 3D Printing
+      link: https://jaimyn.dev/
 
-      - item: Baking
+    - item: Electric Vehicles
+      link: https://jaimyn.dev/
 
 career-profile:
-    title: Summary
-    summary: |
-      I'm passionate about building good software, Linux, electronics, robotics, and remote control aircraft (drones).
-      I am current a software engineer at [My Parcel Locker](https://myparcellocker.com/) and was previously the head of software engineering at a startup.
-      I am nearly finished my bachelors degree in computer science at the Queensland University of Technology and have
-      experience as one of the core infrastructure managers at [Hackerspace Brisbane](https://hsbne.org/). In the past
-      I've also interned at a local fintech startup where I reverse engineered internet banking websites.
+  title: Summary
+  summary: |
+    I'm currently studying a Bachelor of IT (major in Computer Science, minor in Law) at QUT and a senior software engineer at Smarte. 
+    I'm passionate about building great software, electronics, and 3D printing. I love working on personal "side" projects and I'm an 
+    infrastructure maintainer at HSBNE Inc) - Australia's largest makerspace. In the past
+    I've also interned at a local fintech startup where I reverse engineered internet banking websites.
 education:
-    - degree: Bachelor IT (Computer Science)
-      university: Queensland University of Technology
-      time: 2016 - Current
-      details: |
-          - Major in Computer Science
-          - Minor in Mobile Application Development
-          - Minor in Law
+  - degree: Bachelor IT (Computer Science)
+    university: Queensland University of Technology
+    time: 2016 - Current
+    details: |
+      - Major in Computer Science
+      - Minor in Mobile Application Development
+      - Minor in Law
 experiences:
-    - role: Software Engineer
-      time: 2020 - Present
-      company: My Parcel Locker, Brisbane
-      details: |
-        I am part of the software engineering team responsible for developing our management portal,
-        kiosk interface and back-end systems to support our various parcel locker products. 
-          - Vue.js
-          - Node.js
-          - Electron
-          - HTML & CSS
-          - Google Cloud Platform
-          - Webpack and Babel
-          - Dev Ops
-          - Docker
-    - role: Head of Software Engineering
-      time: 2018 - 2020
-      company: National Drones, Brisbane
-      details: |
-        I was in charge of managing our software engineering department. I wrote code, managed dev ops,
-        architected new features and led the software team for National Drones' online data visualisation platform.
-          - Python 3  
-          - Django
-          - Vue.js
-          - HTML & CSS
-          - Javascript
-          - AWS
-          - Webpack and Babel
-          - Dev Ops
-          - Docker
-    - role: Junior Software Developer
-      time: 2017 - 2017
-      company: Fabric Corp, Brisbane
-      details: |
-        I reverse engineered online banking platforms to automatically scrape and process data. 
-          - Node.js
-          - Burpsuite
+  - role: Software Engineer
+    time: 2020 - Present
+    company: Smarte, Brisbane
+    details: |
+      I am part of the full stack software engineering team responsible for developing bespoke software solutions for our clients.
+        - Vue.js (and Ionic's Capacitor)
+        - Node.js
+        - Electron
+        - HTML & CSS
+        - Google Cloud Platform
+        - Webpack and Babel
+        - Dev Ops
+        - Docker
+  - role: Head of Software Engineering
+    time: 2018 - 2020
+    company: A Confidential Drone Company, Brisbane
+    details: |
+      I was in charge of managing our software engineering department. I wrote code, managed dev ops,
+      architected new features and led the software team for an online data visualisation platform.
+        - Python 3  
+        - Django
+        - Vue.js
+        - HTML & CSS
+        - Javascript
+        - AWS
+        - Webpack and Babel
+        - Dev Ops
+        - Docker
+  - role: Junior Software Developer
+    time: 2017 - 2017
+    company: Fabric Corp, Brisbane
+    details: |
+      I reverse engineered online banking platforms to automatically scrape and process data. 
+        - Node.js
+        - Burpsuite
+  - role: President and Vice President
+    time: 2017 - 2019
+    company: Code Network, Brisbane
+    details: |
+      I helped organise one of Brisbane's largest tech clubs and was responsible for everything running smoothly.
+        - Ran hackathons
+        - Negotiated sponsorship deals
+        - Facilitated community engagement
+        - Ran workshops
+  - role: Treasurer and Infrastructure Leader
+    time: 2017 - 2019
+    company: HSBNE Inc., Brisbane
+    details: |
+      I have previously been the association's appointed treasurer, and am currently the Infrastru maintainer responsible for developing our membership systems like our portal, access system, etc.
+        - Managed association finances
+        - Maintain existing digitial infrastructure
+        - Develop new digital infrastructure
+        - Vue.js (and Ionic's Capacitor)
+        - Node.js
+        - Electron
+        - HTML & CSS
+        - Dev Ops
+        - Docker
 projects:
-    title: Projects
-    intro: >
-      I'm passionate about open source software and love contributing to the community. You can find various projects
-      of mine listed here.
-    assignments:
-      - title: Member Matters
-        link: "https://membermatters.org/"
-        tagline: |
-          As part of my volunteer work with HSBNE Inc, I developed a custom (open source) membership portal. 
-          This is currently responsible for managing our 100+ members, RFID access system, RFID machine interlock system,
-          membership invoices and payments, and our digital currency "Spacebucks" used for our vending machines.
+  title: Projects
+  intro: >
+    I'm passionate about open source software and love contributing to the community. You can find some current projects
+    of mine listed here.
+  assignments:
+    - title: Member Matters
+      link: "https://membermatters.org/"
+      tagline: |
+        As part of my volunteer work with HSBNE Inc, I developed a custom (open source) membership portal. 
+        This is currently responsible for managing our 100+ members, RFID access system, RFID machine interlock system,
+        membership invoices and payments, and our digital currency "Spacebucks" used for our vending machines.
 
-      - title: Car Controller
-        link: "https://github.com/jabelone/car-controller"
-        tagline: "An arduino firmware for steering and motor control from a serial interface, complete with R/C control and emergency stop."
+    - title: jCharge
+      link: "https://github.com/jabelone/jCharge"
+      tagline: "A suite of software and hardware that allow for cost and time effective testing of recycled Lithium Ion battery cells."
 
 skills:
-    title: Skills &amp; Proficiencies
-    proficient: |
-      Git, Linux, Python 3, Django, JavaScript (ES6), Vue.js, Vuetify, Docker, Dev Ops (AWS), HTML,
-      CSS, REST APIs, JSON, Chat Bots, 3D Printing, Drone Operations and Piloting
-    familiar: |
-      SQL, Arduino (C++), php, Jira, YouTrack, Reverse Engineering, Electronics and Robotics
+  title: Skills &amp; Proficiencies
+  proficient: |
+    Git, Linux, Python 3, Django, JavaScript (ES6), Vue.js, Ionic's Capacitor, Vuetify, Quasar Framework, Docker, Dev Ops (AWS), HTML,
+    CSS, REST APIs, JSON, Chat Bots, 3D Printing, Drone Operations and Piloting
+  familiar: |
+    SQL, Arduino (C++), php, Jira, YouTrack, Reverse Engineering, Electronics and Robotics
 
 footer: >
-    Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Design based on <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="nofollow">Orbit</a>.
+  Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Design based on <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="nofollow">Orbit</a>.
