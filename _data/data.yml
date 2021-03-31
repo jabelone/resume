@@ -89,7 +89,7 @@ volunteering:
     time: 2017 - Current
     company: HSBNE Inc., Brisbane
     details: |
-      I have previously been the association's appointed treasurer, and am currently the Infrastru maintainer responsible for developing our membership systems like our portal, access system, etc.
+      I have previously been the association's appointed treasurer, and am currently the Infrastructure maintainer responsible for developing our membership systems like our member portal and app, access system, etc.
         - Managed association finances
         - Maintain existing digitial infrastructure
         - Develop new digital infrastructure
@@ -118,7 +118,7 @@ projects:
       link: "https://membermatters.org/"
       tagline: |
         As part of my volunteer work with HSBNE Inc, I developed a custom (open source) membership portal. 
-        This is currently responsible for managing our 100+ members, RFID access system, RFID machine interlock system,
+        This is currently responsible for managing our 100s of members, RFID access system, RFID machine interlock system,
         membership invoices and payments, and our digital currency "Spacebucks" used for our vending machines.
 
     - title: jCharge
