@@ -20,8 +20,12 @@ sidebar:
   goodreads:
 
   languages:
-    - idiom: English
-      level: Native
+    - idiom: Python 3
+      level: Proficient
+    - idiom: JavaScript / Node.js
+      level: Proficient
+    - idiom: TypeScript
+      level: Proficient
 
   interests:
     - item: Electronics
@@ -37,11 +41,11 @@ career-profile:
   title: Summary
   summary: |
     I'm currently studying a Bachelor of IT (major in Computer Science, minor in Mobile Application Development and Minor in Law) at QUT and am a senior software engineer at <a target="_blank" href="https://www.smarte.com.au">Smarte</a>. 
-    I'm passionate about building great software, electronics, and 3D printing. I love working on personal "side" projects and I'm an 
-    infrastructure volunteer at HSBNE Inc) - Australia's largest makerspace. In the past
+    I'm passionate about building great software, electronics, and 3D printing. I love working on personal side projects and I'm an
+    the infrastructure team leader at <a target="_blank" href="https://hsbne.org">HSBNE Inc.</a> (Australia's largest makerspace). In the past
     I've also interned at a local fintech startup where I reverse engineered internet banking websites.
 education:
-  - degree: Bachelor IT (Computer Science)
+  - degree: Bachelor I.T. (Computer Science)
     university: Queensland University of Technology
     time: 2016 - Current
     details: |
@@ -89,7 +93,7 @@ volunteering:
     time: 2017 - Current
     company: HSBNE Inc., Brisbane
     details: |
-      I have previously been the association's appointed treasurer, and am currently the Infrastructure maintainer responsible for developing our membership systems like our member portal and app, access system, etc.
+      I have previously been the association's appointed treasurer, and am currently the infrastructure team leader. I'm responsible for developing our membership systems like our member portal and app, access system, etc.
         - Managed association finances
         - Maintain existing digitial infrastructure
         - Develop new digital infrastructure
@@ -111,10 +115,10 @@ volunteering:
 projects:
   title: Projects
   intro: >
-    I'm passionate about open source software and love contributing to the community. You can find some current projects
-    of mine listed here.
+    I'm passionate about open source software and love contributing to the community. You can find some of my current projects
+    listed here.
   assignments:
-    - title: Member Matters
+    - title: MemberMatters
       link: "https://membermatters.org/"
       tagline: |
         As part of my volunteer work with HSBNE Inc, I developed a custom (open source) membership portal. 
@@ -128,10 +132,10 @@ projects:
 skills:
   title: Skills &amp; Proficiencies
   proficient: |
-    Git, Linux, Python 3, Django, JavaScript and Node.js, TypeScript, Vue.js, Vuetify, Quasar Framework, Docker, Dev Ops (AWS & GCP), HTML,
-    CSS, REST APIs, JSON, Chat Bots, 3D Printing, Basic Electronics Design
+    Git, Linux, Python 3, Django, JavaScript and Node.js, TypeScript, Vue.js, Quasar Framework, Docker, Dev Ops (AWS & GCP), HTML,
+    CSS, REST APIs, JSON, Chat Bots, 3D Printing
   familiar: |
-    Electron, Ionic's Capacitor, SQL, Arduino (C++), php, Reverse Engineering, Robotics
+    Electron, Ionic's Capacitor, Basic Electronics Design, SQL, Arduino (C++), php, Robotics
 
 footer: >
   Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Design based on <a href="https://themes.3rdwavemedia.com/" target="_blank" rel="nofollow">Orbit</a>.
