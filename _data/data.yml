@@ -106,8 +106,20 @@ experiences:
           - Node.js
           - Burpsuite
 volunteering:
+  - role: Director / Head Maker
+    time: 2021 - Current
+    company: Brisbane Makerspace, Brisbane
+    details: |
+      I volunteer (part time) to running Brisbane Makerspace. I am responsible for the day to day operations, and for running workshops, mainting and improving our digital infrastructure, etc.
+        - Manage finances
+        - Maintain digitial and physical infrastructure
+        - Vue.js
+        - Node.js / TypeScript
+        - HTML & CSS
+        - Dev Ops
+        - Docker
   - role: Treasurer and Infrastructure Leader
-    time: 2017 - Current
+    time: 2016 - 2021
     company: HSBNE Inc., Brisbane
     details: |
       I have previously been the association's appointed treasurer, and am currently the infrastructure team leader. I'm responsible for developing our membership systems like our member portal and app, access system, etc.
