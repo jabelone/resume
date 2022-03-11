@@ -116,7 +116,7 @@ volunteering:
         - Manage finances
         - Maintain digital infrastructure (membership portal/wiki)
         - Vue.js
-        - Node.js / TypeScript
+        - Node.js / TypeScript / JavaScript
         - HTML & CSS
         - Dev Ops
         - Docker
@@ -129,8 +129,7 @@ volunteering:
         - Maintain existing digital infrastructure
         - Develop new digital infrastructure
         - Vue.js (and Ionic's Capacitor)
-        - Node.js
-        - Electron
+        - Node.js / JavaScript
         - HTML & CSS
         - Dev Ops
         - Docker
@@ -148,7 +147,7 @@ projects:
     intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine listed here.
     assignments:
       - title: Member Matters
-        link: "https://membermatters.org/"
+        link: "https://github.com/membermatters/MemberMatters/"
         tagline: |
           As part of my previous volunteer work with HSBNE Inc (and now Brisbane Makerspace), I developed an open-source membership portal. 
           This is currently responsible for managing hundreds of members, the RFID access system, RFID machine interlock system,
@@ -161,9 +160,9 @@ projects:
 skills:
     title: Skills &amp; Proficiencies
     proficient: |
-      JavaScript (Node.js / TypeScript & Frontend), Python 3, Vue.js & React, HTML/CSS, Django, Express, Git, Linux, Docker, Dev Ops
+      JavaScript, NodeJS, TypeScript, Python 3, Vue.js & React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI Systems, etc.), Cloudflare, Sentry
     familiar: |
-      SQL, Arduino (C++), php
+      Webpack, Babel, SQL, Arduino (C++), php
 
 footer: >
     Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
