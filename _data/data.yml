@@ -73,11 +73,10 @@ experiences:
     details: |
       I work as a backend software and devops engineer across a wide range of client projects. 
         - Google Cloud Platform
-        - Node.js / TypeScript
-        - Firebase
+        - Node.js / TypeScript / JavaScript
+        - Firebase and Cloud Functions
         - Webpack and Babel
-        - Dev Ops
-        - Docker
+        - Dev Ops, CI/CD Systems & Docker etc.
   - role: Software Engineer
     time: 2020 - 2021
     company: My Parcel Locker / Smarte, Brisbane
@@ -90,23 +89,20 @@ experiences:
         - HTML & CSS
         - Google Cloud Platform
         - Webpack and Babel
-        - Dev Ops
-        - Docker
+        - Dev Ops, Docker & Sentry
   - role: Head of Software Engineering
     time: 2018 - 2020
     company: National Drones, Brisbane
     details: |
       I was in charge of managing our software engineering department. I wrote code, managed dev ops,
       architected new features and led the software team for National Drones' online data visualisation platform.
-        - Python 3  
-        - Django
+        - Python 3  & Django
         - Vue.js
         - HTML & CSS
         - Javascript
         - AWS
         - Webpack and Babel
-        - Dev Ops
-        - Docker
+        - Dev Ops & Docker
   - role: Junior Software Developer
     time: 2017 - 2018
     company: Fabric Corp, Brisbane
@@ -125,8 +121,7 @@ volunteering:
         - Vue.js
         - Node.js / TypeScript / JavaScript
         - HTML & CSS
-        - Dev Ops
-        - Docker
+        - Dev Ops, Docker, Cloudflare & Sentry
   - role: Treasurer and Infrastructure Leader
     time: 2016 - 2021
     company: HSBNE Inc., Brisbane
@@ -135,11 +130,6 @@ volunteering:
         - Managed association finances
         - Maintain existing digital infrastructure
         - Develop new digital infrastructure
-        - Vue.js (and Ionic's Capacitor)
-        - Node.js / JavaScript
-        - HTML & CSS
-        - Dev Ops
-        - Docker
   - role: President and Vice President
     time: 2017 - 2019
     company: Code Network, Brisbane
