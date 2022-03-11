@@ -38,75 +38,82 @@ sidebar:
     - item: Teaching People New Technologies
 
 career-profile:
-    title: Summary
-    summary: |
-      I'm passionate about building good software and making cool stuff.
-      I am currently a software engineer at [Icon Technology Studio](https://icontechstudio.com) and was previously the 
-      head of software engineering at a local drone software startup. In the past
-      I've also interned at a local fintech startup where I reverse engineered internet banking websites. I have 
-      volunteered a significant amount of time as the team lead of infrastructure (and at one point as the treasurer) of
-      [Hackerspace Brisbane](https://hsbne.org/) where I redeveloped their membership software systems.
-      
-      I am nearly finished my bachelor's degree in computer science at the Queensland University of Technology which I 
-      have been working on part-time while I work full time. I also started
-      a small social enterprise called Brisbane Makerspace which is a community workshop space for people to
-      learn about and use tools like 3D printers, laser cutters, and electronics prototyping equipment.
+  title: Summary
+  summary: |
+    I'm passionate about building good software and making cool stuff.
+    I am currently a software engineer at [Icon Technology Studio](https://icontechstudio.com) and was previously the 
+    head of software engineering at a local drone software startup. In the past
+    I've also interned at a local fintech startup where I reverse engineered internet banking websites. I have 
+    volunteered a significant amount of time as the team lead of infrastructure (and at one point as the treasurer) of
+    [Hackerspace Brisbane](https://hsbne.org/) where I redeveloped their membership software systems.
+    
+    I am nearly finished my bachelor's degree in computer science at the Queensland University of Technology which I 
+    have been working on part-time while I work full time. I also started
+    a small social enterprise called Brisbane Makerspace which is a community workshop space for people to
+    learn about and use tools like 3D printers, laser cutters, and electronics prototyping equipment.
+    
+    I have practical experience across the full stack of software development, with a strong knowledge of JavaScript and common web technologies.
+    I love making good software that's bug free, and creating exceptional user experiences. Most of my professional 
+    experience includes working on projects with JavaScript, TypeScript, NodeJS, a variety of web frameworks, 
+    and devops, CI/CD and similar systems. I love learning on the job, and have a passion for learning new technologies.
+    I've setup build systems using babel, webpack and npm; have familiarity with React and Typescript; experience 
+    configuring production ready services like Cloudflare, Nginx and Sentry; and have a good understanding of Docker.
 education:
-    - degree: Bachelor IT (Computer Science)
-      university: Queensland University of Technology
-      time: 2016 - Current (part-time)
-      details: |
-          - Major in Computer Science
-          - Minor in Mobile Application Development
-          - Minor in Entrepreneurship
+  - degree: Bachelor IT (Computer Science)
+    university: Queensland University of Technology
+    time: 2016 - Current (part-time)
+    details: |
+      - Major in Computer Science
+      - Minor in Mobile Application Development
+      - Minor in Entrepreneurship
 experiences:
-    - role: Software Engineer
-      time: 2021 - Current
-      company: Icon Technology Studio, Brisbane
-      details: |
-        I work as a backend software and devops engineer across a wide range of client projects. 
-          - Google Cloud Platform
-          - Node.js / TypeScript
-          - Firebase
-          - Webpack and Babel
-          - Dev Ops
-          - Docker
-    - role: Software Engineer
-      time: 2020 - 2021
-      company: My Parcel Locker / Smarte, Brisbane
-      details: |
-        I was part of the software engineering team responsible for developing our user-facing online portal,
-        kiosk interface and back-end systems to support our various parcel locker products. 
-          - Vue.js
-          - Node.js / TypeScript
-          - Electron
-          - HTML & CSS
-          - Google Cloud Platform
-          - Webpack and Babel
-          - Dev Ops
-          - Docker
-    - role: Head of Software Engineering
-      time: 2018 - 2020
-      company: National Drones, Brisbane
-      details: |
-        I was in charge of managing our software engineering department. I wrote code, managed dev ops,
-        architected new features and led the software team for National Drones' online data visualisation platform.
-          - Python 3  
-          - Django
-          - Vue.js
-          - HTML & CSS
-          - Javascript
-          - AWS
-          - Webpack and Babel
-          - Dev Ops
-          - Docker
-    - role: Junior Software Developer
-      time: 2017 - 2018
-      company: Fabric Corp, Brisbane
-      details: |
-        I reverse engineered online banking platforms to automatically scrape and process data. 
-          - Node.js
-          - Burpsuite
+  - role: Software Engineer
+    time: 2021 - Current
+    company: Icon Technology Studio, Brisbane
+    details: |
+      I work as a backend software and devops engineer across a wide range of client projects. 
+        - Google Cloud Platform
+        - Node.js / TypeScript
+        - Firebase
+        - Webpack and Babel
+        - Dev Ops
+        - Docker
+  - role: Software Engineer
+    time: 2020 - 2021
+    company: My Parcel Locker / Smarte, Brisbane
+    details: |
+      I was part of the software engineering team responsible for developing our user-facing online portal,
+      kiosk interface and back-end systems to support our various parcel locker products. 
+        - Vue.js
+        - Node.js / TypeScript
+        - Electron
+        - HTML & CSS
+        - Google Cloud Platform
+        - Webpack and Babel
+        - Dev Ops
+        - Docker
+  - role: Head of Software Engineering
+    time: 2018 - 2020
+    company: National Drones, Brisbane
+    details: |
+      I was in charge of managing our software engineering department. I wrote code, managed dev ops,
+      architected new features and led the software team for National Drones' online data visualisation platform.
+        - Python 3  
+        - Django
+        - Vue.js
+        - HTML & CSS
+        - Javascript
+        - AWS
+        - Webpack and Babel
+        - Dev Ops
+        - Docker
+  - role: Junior Software Developer
+    time: 2017 - 2018
+    company: Fabric Corp, Brisbane
+    details: |
+      I reverse engineered online banking platforms to automatically scrape and process data. 
+        - Node.js
+        - Burpsuite
 volunteering:
   - role: Director / Head Maker
     time: 2021 - Current
@@ -143,26 +150,26 @@ volunteering:
         - Facilitated community engagement
         - Ran workshops
 projects:
-    title: Projects
-    intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine listed here.
-    assignments:
-      - title: Member Matters
-        link: "https://github.com/membermatters/MemberMatters/"
-        tagline: |
-          As part of my previous volunteer work with HSBNE Inc (and now Brisbane Makerspace), I developed an open-source membership portal. 
-          This is currently responsible for managing hundreds of members, the RFID access system, RFID machine interlock system,
-          membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases.
+  title: Projects
+  intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine listed here.
+  assignments:
+    - title: Member Matters
+      link: "https://github.com/membermatters/MemberMatters/"
+      tagline: |
+        As part of my previous volunteer work with HSBNE Inc (and now Brisbane Makerspace), I developed an open-source membership portal. 
+        This is currently responsible for managing hundreds of members, the RFID access system, RFID machine interlock system,
+        membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases.
 
-      - title: jCharge
-        link: "https://github.com/jabelone/jCharge"
-        tagline: "A suite of software and hardware that allow for cost and time effective testing of recycled Lithium Ion battery cells."
+    - title: jCharge
+      link: "https://github.com/jabelone/jCharge"
+      tagline: "A suite of software and hardware that allow for cost and time effective testing of recycled Lithium Ion battery cells."
 
 skills:
-    title: Skills &amp; Proficiencies
-    proficient: |
-      JavaScript, NodeJS, TypeScript, Python 3, Vue.js & React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI Systems, etc.), Cloudflare, Sentry
-    familiar: |
-      Webpack, Babel, SQL, Arduino (C++), php
+  title: Skills &amp; Proficiencies
+  proficient: |
+    JavaScript, NodeJS, TypeScript, Python 3, Vue.js & React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
+  familiar: |
+    Webpack, Babel, SQL, Arduino (C++), php
 
 footer: >
-    Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
+  Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
