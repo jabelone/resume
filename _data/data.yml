@@ -24,59 +24,74 @@ sidebar:
       level: Proficient
     - idiom: Node.js / TypeScript
       level: Proficient
+    - idiom: Vue.js / HTML / CSS
+      level: Proficient
+    - idiom: Arduino (C++ like) / React
+      level: Beginner
 
   interests:
     - item: Software Development
       link: https://jaimyn.dev/
 
-    - item: Electric Vehicles
+    - item: DIY Projects
       link: https://blog.jaimyn.dev/
 
-    - item: Makerspace Communities and DIY Projects
-      link: https://brisbanemaker.space/
-
-    - item: Teaching People New Technologies
+    - item: New Technologies
 
 career-profile:
   title: Summary
   summary: |
     I'm passionate about building good software and making cool stuff.
     I am currently a software engineer at [Icon Technology Studio](https://icontechstudio.com) and was previously the 
-    head of software engineering at a local drone software startup. In the past
-    I've also interned at a local fintech startup where I reverse engineered internet banking websites. I have 
+    head of software engineering at a local drone software startup. I have 
     volunteered a significant amount of time as the team lead of infrastructure (and at one point as the treasurer) of
-    [Hackerspace Brisbane](https://hsbne.org/) where I redeveloped their membership software systems.
+    [Hackerspace Brisbane](https://hsbne.org/).
     
-    I am nearly finished my bachelor's degree in computer science at the Queensland University of Technology which I 
-    have been working on part-time while I work full time. I also started
-    a small social enterprise called Brisbane Makerspace which is a community workshop space for people to
-    learn about and use tools like 3D printers, laser cutters, and electronics prototyping equipment.
+    I have a degree in Computer Science from the Queensland University of Technology. I also started
+    a small social enterprise called [Brisbane Makerspace](https://brisbanemaker.space) which is a community workshop 
+    space for people to learn about and use tools like 3D printers, laser cutters, and electronics prototyping
+    equipment.
     
-    I have practical experience across the full stack of software development, with a strong knowledge of JavaScript and common web technologies.
-    I love making good software that's bug free, and creating exceptional user experiences. Most of my professional 
-    experience includes working on projects with JavaScript, TypeScript, NodeJS, a variety of web frameworks, 
+    I have practical experience across the full stack of software development. I love making good software that's bug 
+    free, and creating exceptional user experiences. Most of my professional 
+    experience includes working on projects with JavaScript, TypeScript, Node.js, Python, a variety of web frameworks, 
     and devops, CI/CD and similar systems. I love learning on the job, and have a passion for learning new technologies.
     I've setup build systems using babel, webpack and npm; have familiarity with React and Typescript; experience 
     configuring production ready services like Cloudflare, Nginx and Sentry; and have a good understanding of Docker.
+    
+    My biggest strengths are my ability to rapidly learn new technologies and that I am competent across all areas of
+    software engineering/development rather than specialising in a certain area.
 education:
   - degree: Bachelor IT (Computer Science)
     university: Queensland University of Technology
-    time: 2016 - Current (part-time)
+    time: 2016 - 2022 (part-time)
     details: |
       - Major in Computer Science
       - Minor in Mobile Application Development
-      - Minor in Entrepreneurship
+      - Completed some Entrepreneurship & Law electives
 experiences:
-  - role: Software Engineer
+  - role: Software & Devops Engineer
     time: 2021 - Current
     company: Icon Technology Studio, Brisbane
     details: |
       I work as a backend software and devops engineer across a wide range of client projects. 
         - Google Cloud Platform
-        - Node.js / TypeScript / JavaScript
+        - Node.js / TypeScript / JavaScript / Python
+        - React (beginner level) / Vue.js (intermediate level)
         - Firebase and Cloud Functions
-        - Webpack and Babel
         - Dev Ops, CI/CD Systems & Docker etc.
+  - role: Director / Head Maker
+    time: 2021 - Current
+    company: Brisbane Makerspace, Brisbane
+    details: |
+      I run (part-time) a social enterprise called Brisbane Makerspace. I am responsible for the day to day operations, 
+      running workshops, maintaining and improving our digital infrastructure (swipe system, websites etc.), etc.
+        - Manage finances
+        - Maintain digital infrastructure (membership portal/wiki)
+        - Vue.js
+        - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
+        - HTML & CSS
+        - Dev Ops, Docker, Cloudflare & Sentry
   - role: Software Engineer
     time: 2020 - 2021
     company: My Parcel Locker / Smarte, Brisbane
@@ -96,7 +111,7 @@ experiences:
     details: |
       I was in charge of managing our software engineering department. I wrote code, managed dev ops,
       architected new features and led the software team for National Drones' online data visualisation platform.
-        - Python 3  & Django
+        - Python 3 & Django
         - Vue.js
         - HTML & CSS
         - Javascript
@@ -107,21 +122,10 @@ experiences:
     time: 2017 - 2018
     company: Fabric Corp, Brisbane
     details: |
-      I reverse engineered online banking platforms to automatically scrape and process data. 
+      I reverse engineered online banking websites to automatically scrape and process data. 
         - Node.js
         - Burpsuite
 volunteering:
-  - role: Director / Head Maker
-    time: 2021 - Current
-    company: Brisbane Makerspace, Brisbane
-    details: |
-      I volunteer (part-time) running Brisbane Makerspace. I am responsible for the day to day operations, for running workshops, maintaining and improving our digital infrastructure, etc.
-        - Manage finances
-        - Maintain digital infrastructure (membership portal/wiki)
-        - Vue.js
-        - Node.js / TypeScript / JavaScript
-        - HTML & CSS
-        - Dev Ops, Docker, Cloudflare & Sentry
   - role: Treasurer and Infrastructure Leader
     time: 2016 - 2021
     company: HSBNE Inc., Brisbane
@@ -131,7 +135,7 @@ volunteering:
         - Maintain existing digital infrastructure
         - Develop new digital infrastructure
   - role: President and Vice President
-    time: 2017 - 2019
+    time: 2016 - 2019
     company: Code Network, Brisbane
     details: |
       I helped organise one of Brisbane's largest tech clubs and was responsible for everything running smoothly.
@@ -147,8 +151,8 @@ projects:
       link: "https://github.com/membermatters/MemberMatters/"
       tagline: |
         As part of my previous volunteer work with HSBNE Inc (and now Brisbane Makerspace), I developed an open-source membership portal. 
-        This is currently responsible for managing hundreds of members, the RFID access system, RFID machine interlock system,
-        membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases.
+        This is currently responsible for managing hundreds of members, the swipe card access system, swipe card tool interlock system,
+        membership invoices and payments, and our digital currency "Memberbucks" used for vending machines and purchases.
 
     - title: jCharge
       link: "https://github.com/jabelone/jCharge"
@@ -157,9 +161,9 @@ projects:
 skills:
   title: Skills &amp; Proficiencies
   proficient: |
-    JavaScript, NodeJS, TypeScript, Python 3, Vue.js & React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
+    JavaScript, Node.js, TypeScript, Python 3, Vue.js, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
   familiar: |
-    Webpack, Babel, SQL, Arduino (C++), php
+    React, Webpack, Babel, SQL, Arduino (C++), php
 
 footer: >
   Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
