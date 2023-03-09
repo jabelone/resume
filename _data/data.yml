@@ -92,13 +92,13 @@ experiences:
         - Dev Ops, Docker, Cloudflare & Sentry
   
   - role: Software & Devops Engineer
-    time: 2021 - Current
+    time: 2021 - 2023
     company: Icon Technology Studio, Brisbane
     details: |
       I work as a backend software and devops engineer across a wide range of client projects. 
         - Google Cloud Platform
         - Node.js / TypeScript / JavaScript / Python
-        - React (beginner level) / Vue.js (intermediate level)
+        - React (beginner level) / Vue.js
         - Firebase and Cloud Functions
         - Dev Ops, CI/CD Systems & Docker etc.
   - role: Software Engineer
@@ -170,9 +170,9 @@ projects:
 skills:
   title: Skills &amp; Proficiencies
   proficient: |
-    JavaScript, Node.js, TypeScript, Python 3, Vue.js, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
+    JavaScript, Node.js, TypeScript, Python 3, Vue.js, React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
   familiar: |
-    React, Webpack, Babel, SQL, Arduino (C++), php
+    Webpack, Babel, SQL, Arduino (C++), php
 
 footer: >
   Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
