@@ -24,9 +24,9 @@ sidebar:
       level: Proficient
     - idiom: Node.js / TypeScript
       level: Proficient
-    - idiom: Vue.js / HTML / CSS
+    - idiom: Vue.js / React / HTML / CSS
       level: Proficient
-    - idiom: Arduino (C++ like) / React
+    - idiom: Arduino (C++ like)
       level: Beginner
 
   interests:
@@ -41,9 +41,9 @@ sidebar:
 career-profile:
   title: Summary
   summary: |
-    I'm passionate about building good software and making cool stuff.
-    I am currently a software engineer at [Icon Technology Studio](https://icontechstudio.com) and was previously the 
-    head of software engineering at a local drone software startup. I have 
+    I'm passionate about building good software and working on cool side projects.
+    I am currently a software engineer at [Aginic Ventures](https://aginic.ventures) and was previously the 
+    founding software engineer at a local drone software company. I have 
     volunteered a significant amount of time as the team lead of infrastructure (and at one point as the treasurer) of
     [Hackerspace Brisbane](https://hsbne.org/).
     
@@ -52,9 +52,9 @@ career-profile:
     space for people to learn about and use tools like 3D printers, laser cutters, and electronics prototyping
     equipment.
     
-    I have practical experience across the full stack of software development. I love making good software that's bug 
+    I have practical experience across the full stack of software development. I love making good software that is bug 
     free, and creating exceptional user experiences. Most of my professional 
-    experience includes working on projects with JavaScript, TypeScript, Node.js, Python, a variety of web frameworks, 
+    experience includes working on projects with JavaScript, TypeScript, Vue.js, Node.js, Python, a variety of web frameworks, 
     and devops, CI/CD and similar systems. I love learning on the job, and have a passion for learning new technologies.
     I've setup build systems using babel, webpack and npm; have familiarity with React and Typescript; experience 
     configuring production ready services like Cloudflare, Nginx and Sentry; and have a good understanding of Docker.
@@ -70,15 +70,14 @@ education:
       - Minor in Mobile Application Development
       - Completed some Entrepreneurship & Law electives
 experiences:
-  - role: Software & Devops Engineer
-    time: 2021 - Current
-    company: Icon Technology Studio, Brisbane
+  - role: Senior Software Engineer
+    time: 2023 - Current
+    company: Aginic Ventures, Brisbane
     details: |
-      I work as a backend software and devops engineer across a wide range of client projects. 
-        - Google Cloud Platform
-        - Node.js / TypeScript / JavaScript / Python
-        - React (beginner level) / Vue.js (intermediate level)
-        - Firebase and Cloud Functions
+      I work as a senior software and devops engineer that specifically works with startup founders to build their product and business. 
+        - AWS / Terraform
+        - Node.js / TypeScript / JavaScript
+        - React / HTML / CSS / Tailwind
         - Dev Ops, CI/CD Systems & Docker etc.
   - role: Director / Head Maker
     time: 2021 - Current
@@ -91,6 +90,17 @@ experiences:
         - Vue.js / HTML / CSS
         - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
         - Dev Ops, Docker, Cloudflare & Sentry
+  
+  - role: Software & Devops Engineer
+    time: 2021 - Current
+    company: Icon Technology Studio, Brisbane
+    details: |
+      I work as a backend software and devops engineer across a wide range of client projects. 
+        - Google Cloud Platform
+        - Node.js / TypeScript / JavaScript / Python
+        - React (beginner level) / Vue.js (intermediate level)
+        - Firebase and Cloud Functions
+        - Dev Ops, CI/CD Systems & Docker etc.
   - role: Software Engineer
     time: 2020 - 2021
     company: My Parcel Locker / Smarte, Brisbane
@@ -104,7 +114,7 @@ experiences:
         - Google Cloud Platform
         - Webpack and Babel
         - Dev Ops, Docker & Sentry
-  - role: Head of Software Engineering
+  - role: Founding Software Engineer
     time: 2018 - 2020
     company: National Drones, Brisbane
     details: |
