@@ -21,11 +21,13 @@ sidebar:
 
   languages:
     - idiom: Python 3
-      level: Proficient
+      level: Experienced
     - idiom: Node.js / TypeScript
-      level: Proficient
+      level: Experienced
     - idiom: Vue.js / React / HTML / CSS
-      level: Proficient
+      level: Experienced
+    - idiom: C# / dotnet core
+      level: Familiar
     - idiom: Arduino (C++ like)
       level: Beginner
 
@@ -42,25 +44,23 @@ career-profile:
   title: Summary
   summary: |
     I'm passionate about building good software and working on cool side projects.
-    I am currently a software engineer at [Aginic Ventures](https://aginic.ventures) and was previously the 
-    founding software engineer at a local drone software company. I have 
+    I have a degree in Computer Science from the Queensland University of Technology and am currently a senior software engineer at [Mantel Group](https://mantelgroup.com.au). I have also
     volunteered a significant amount of time as the team lead of infrastructure (and at one point as the treasurer) of
-    [Hackerspace Brisbane](https://hsbne.org/).
+    [Hackerspace Brisbane](https://hsbne.org/) and was the founder and current president of [Brisbane Makerspace](https://brisbanemaker.space).
     
-    I have a degree in Computer Science from the Queensland University of Technology. I also started
-    a small social enterprise called [Brisbane Makerspace](https://brisbanemaker.space) which is a community workshop 
-    space for people to learn about and use tools like 3D printers, laser cutters, and electronics prototyping
-    equipment.
+    I founded
+    a not-for-profit called [Brisbane Makerspace](https://brisbanemaker.space) which is a community workshop 
+    space for people to socialise and learn about tools like 3D printers, laser cutters, and electronics.
     
-    I have practical experience across the full stack of software development. I love making good software that is bug 
-    free, and creating exceptional user experiences. Most of my professional 
-    experience includes working on projects with JavaScript, TypeScript, Vue.js, Node.js, Python, a variety of web frameworks, 
-    and devops, CI/CD and similar systems. I love learning on the job, and have a passion for learning new technologies.
-    I've setup build systems using babel, webpack and npm; have familiarity with React and Typescript; experience 
-    configuring production ready services like Cloudflare, Nginx and Sentry; and have a good understanding of Docker.
+    I have practical experience across the full stack of software development including hardware integration, backend, frontend and devops. 
+    I love making good software, and creating exceptional user experiences. Most of my professional 
+    experience includes working on projects with JavaScript, TypeScript, C#, Vue.js, React, Node.js, Python, a variety of web frameworks, 
+    devops, CI/CD and similar systems. I love learning on the job, and have a passion for learning new technologies.
+    I've setup build systems using babel, webpack and npm; and have experience 
+    configuring production ready services like Cloudflare, Nginx and Sentry. I also have a good understanding of Docker and containerisation.
     
-    My biggest strengths are my ability to rapidly learn new technologies and that I am competent across all areas of
-    software engineering/development rather than specialising in a certain area.
+    My biggest strengths are my ability to rapidly learn new technologies and problem solve, and that I am competent across most areas of
+    software engineering rather than specialising in a certain area.
 education:
   - degree: Bachelor IT (Computer Science)
     university: Queensland University of Technology
@@ -72,25 +72,14 @@ education:
 experiences:
   - role: Senior Software Engineer
     time: 2023 - Current
-    company: Aginic Ventures, Brisbane
+    company: Mantel Group, Brisbane
     details: |
-      I work as a senior software and devops engineer that specifically works with startup founders to build their product and business. 
+      I work as a senior software and devops engineer that works with startup founders to build their product and business. 
         - AWS / Terraform
-        - Node.js / TypeScript / JavaScript
-        - React / HTML / CSS / Tailwind
+        - Node.js / TypeScript / JavaScript / C#
+        - Vue.js / React / HTML / CSS / Tailwind
         - Dev Ops, CI/CD Systems & Docker etc.
-  - role: Director / Head Maker
-    time: 2021 - Current
-    company: Brisbane Makerspace, Brisbane
-    details: |
-      I run (part-time) a social enterprise called Brisbane Makerspace. I am responsible for the day to day operations, 
-      running workshops, maintaining and improving our digital infrastructure (swipe system, websites etc.), etc.
-        - Manage finances
-        - Maintain digital infrastructure (membership portal/wiki)
-        - Vue.js / HTML / CSS
-        - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
-        - Dev Ops, Docker, Cloudflare & Sentry
-  
+        - Hardware and peripheral integration
   - role: Software & Devops Engineer
     time: 2021 - 2023
     company: Icon Technology Studio, Brisbane
@@ -135,6 +124,17 @@ experiences:
         - Node.js
         - Burpsuite
 volunteering:
+  - role: President & Head Maker
+    time: 2021 - Current
+    company: Brisbane Makerspace, Brisbane
+    details: |
+      I help run a local not-for-profit called Brisbane Makerspace (officially incorporated as Meanjin Makerspace). I am responsible for the day to day operations, 
+      running workshops, maintaining and improving our digital infrastructure (swipe system, member portal, website etc.), membership engagement etc.
+        - Manage finances & operations
+        - Maintain digital infrastructure (membership portal/wiki/website etc.)
+        - Vue.js / HTML / CSS
+        - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
+        - Dev Ops, Docker, Cloudflare
   - role: Treasurer and Infrastructure Leader
     time: 2016 - 2021
     company: HSBNE Inc., Brisbane
@@ -154,25 +154,23 @@ volunteering:
         - Ran workshops
 projects:
   title: Projects
-  intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine listed here.
+  intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine on my GitHub account, but the most important one is MemberMatters below.
   assignments:
     - title: Member Matters
       link: "https://github.com/membermatters/MemberMatters/"
       tagline: |
         As part of my previous volunteer work with HSBNE Inc (and now Brisbane Makerspace), I developed an open-source membership portal. 
         This is currently responsible for managing hundreds of members, the swipe card access system, swipe card tool interlock system,
-        membership invoices and payments, and our digital currency "Memberbucks" used for vending machines and purchases.
-
-    - title: jCharge
-      link: "https://github.com/jabelone/jCharge"
-      tagline: "A suite of software and hardware that allow for cost and time effective testing of recycled Lithium Ion battery cells."
+        membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases.
 
 skills:
   title: Skills &amp; Proficiencies
-  proficient: |
+  experienced: |
     JavaScript, Node.js, TypeScript, Python 3, Vue.js, React, HTML/CSS, Git, Linux, Docker, Dev Ops (including Nginx, Proxies, CI/CD Systems, etc.), Cloudflare, Sentry
   familiar: |
-    Webpack, Babel, SQL, Arduino (C++), php
+    C#, dotnet core, Arduino (C++)
+  beginner: |
+    Webpack, Babel, SQL, php
 
 footer: >
   Made with <i class="fas fa-heart"></i> by Jaimyn Mayer.
