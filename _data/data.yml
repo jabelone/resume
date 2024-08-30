@@ -26,9 +26,11 @@ sidebar:
       level: Experienced
     - idiom: Vue.js / React / HTML / CSS
       level: Experienced
-    - idiom: C# / dotnet core
+    - idiom: C#
       level: Familiar
-    - idiom: Arduino (C++ like)
+    - idiom: Arduino (C++)
+      level: Beginner
+    - idiom: Flutter / Dart
       level: Beginner
 
   interests:
@@ -38,7 +40,7 @@ sidebar:
     - item: DIY Projects
       link: https://blog.jaimyn.dev/
 
-    - item: New Technologies
+    - item: New Tech
 
 career-profile:
   title: Summary
@@ -75,11 +77,12 @@ experiences:
     company: Mantel Group, Brisbane
     details: |
       I work as a senior software and devops engineer that works with startup founders to build their product and business. 
-        - AWS / Terraform
-        - Node.js / TypeScript / JavaScript / C#
+        - AWS / GCP
+        - TypeScript / Python / C#
         - Vue.js / React / HTML / CSS / Tailwind
         - Dev Ops, CI/CD Systems & Docker etc.
         - Hardware and peripheral integration
+        - Flutter / Dart (limited proof of concept web app)
   - role: Software & Devops Engineer
     time: 2021 - 2023
     company: Icon Technology Studio, Brisbane
@@ -103,11 +106,11 @@ experiences:
         - Google Cloud Platform
         - Webpack and Babel
         - Dev Ops, Docker & Sentry
-  - role: Founding Software Engineer
+  - role: Software Engineer
     time: 2018 - 2020
     company: National Drones, Brisbane
     details: |
-      I was in charge of managing our software engineering department. I wrote code, managed dev ops,
+      I was in charge of managing our software engineering team. I wrote code, managed dev ops,
       architected new features and led the software team for National Drones' online data visualisation platform.
         - Python 3 & Django
         - Vue.js
@@ -129,8 +132,8 @@ volunteering:
     company: Brisbane Makerspace, Brisbane
     details: |
       I help run a local not-for-profit called Brisbane Makerspace (officially incorporated as Meanjin Makerspace). I am responsible for the day to day operations, 
-      running workshops, maintaining and improving our digital infrastructure (swipe system, member portal, website etc.), membership engagement etc.
-        - Manage finances & operations
+      running workshops, maintaining and improving our digital infrastructure (swipe system, member portal, website etc.) etc.
+        - Setup and maintain networking/internet infrastructure
         - Maintain digital infrastructure (membership portal/wiki/website etc.)
         - Vue.js / HTML / CSS
         - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
