@@ -1,39 +1,56 @@
 @media print
    {
+      body {
+         -webkit-print-color-adjust: exact!important;
+         print-color-adjust: exact!important;
+         padding: 0;
+      }
+
+      a[href]:after {
+         content: none !important;
+      }
+
     @page {
         size: A4;
     }
-    body {
-       font-size: 12pt;
+
+    .main-wrapper {
+       max-width: 100%;
+       margin: 0;
+       padding: 20px;
     }
 
-    img.avatar {
-        filter: grayscale(1);
-        -webkit-filter: greyscale(1);
-    }
-   .main-wrapper .time {
-       float: right;
-        color: black !important;
-        -webkit-print-color-adjust: exact; 
-   }
     .sidebar-wrapper {
-        position: static;
-        float: right;
-        width: 40%;
-        -webkit-print-color-adjust: exact; 
+       padding: 0;
+    }
+
+    .remove-container-print {
+       display: none;
+    }
+
+    .remove-container-normal {
+       display: unset!important;
     }
 
     .remove-container.container-block {
        display: none;
     }
 
-    footer {
+    .footer .copyright {
        display: none;
     }
 
-    .skillset .level-bar-inner {
-       background-color: black !important;
-       -webkit-print-color-adjust: exact; 
+    .footer .pdf {
+       display: block;
     }
 
+    .footer {
+        margin-top: 0!important;
+    }
 }
+
+
+
+    .remove-container-normal {
+       display: none;
+    }

@@ -1,33 +1,50 @@
 {% assign sidebar = site.data.data.sidebar %}
 <div class="sidebar-wrapper">
+  <div
+    style="
+      display: flex;
+      flex-direction: row;
+      justify-content: start;
+      align-items: stretch;
+    "
+  >
+    <div
+      style="
+        padding: 20px;
+        background: #c08546;
+        padding-bottom: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      "
+    >
+      {% if sidebar.name %}
+      <img
+        class="avatar"
+        src="/assets/images/{{ sidebar.avatar }}"
+        alt="profile picture"
+      />
+      {% endif %} {% if sidebar.name %}
+      <h1 class="name">{{ sidebar.name }}</h1>
+      {% endif %} {% if sidebar.tagline %}
+      <h3 class="tagline">{{ sidebar.tagline }}</h3>
+      {% endif %}
+    </div>
+    <div
+      style="
+        background: #fda246;
+        display: flex;
+        flex-grow: 1;
+        flex-direction: row;
+        padding-bottom: 20px;
+      "
+    >
+      <div>{% include contact.html %}</div>
+      <div class="remove-container-print">{% include language.html %}</div>
+    </div>
+  </div>
+  <!--//profile-container-->
+</div>
 
-  <div class="profile-container">
-
-    {% if sidebar.name %}
-    <img class="avatar" src="/assets/images/{{ sidebar.avatar }}" alt="profile picture" />
-    {% endif %}
-
-    {% if sidebar.name %}
-    <h1 class="name">{{ sidebar.name }}</h1>
-    {% endif %}
-
-    {% if sidebar.tagline %}
-    <h3 class="tagline">{{ sidebar.tagline }}</h3>
-    {% endif %}
-
-  </div><!--//profile-container-->
-
-  {% include contact.html %}
-
-  {% if sidebar.education %}
-    {% include education.html %}
-  {% endif %}
-
-  {% include language.html %}
-  {% include interests.html %}
-
-  {% if sidebar.about %}
-    {% include about.html %}
-  {% endif %}
-
-</div><!--//sidebar-wrapper-->
+<!--//sidebar-wrapper-->
