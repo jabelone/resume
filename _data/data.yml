@@ -4,7 +4,7 @@ sidebar:
 
   # Profile information
   name: Jaimyn Mayer
-  tagline: Full Stack Developer
+  tagline: Senior Full Stack Engineer
   avatar: profile.jpg # file to use from /assets/images/
 
   # Sidebar links
@@ -20,18 +20,16 @@ sidebar:
   goodreads:
 
   languages:
-    - idiom: Node.js / TypeScript
+    - idiom: GenAI Accelerated Development
+      level: Experienced
+    - idiom: LLM and Agentic AI Systems
+      level: Experienced
+    - idiom: Python / Django / FastAPI
+      level: Experienced
+    - idiom: Node.js / TypeScript / Express
       level: Experienced
     - idiom: Vue.js / ReactJS / HTML / CSS
       level: Experienced
-    - idiom: Python 3 & Django
-      level: Experienced
-    - idiom: Golang
-      level: Working Knowledge
-    - idiom: C#
-      level: Working Knowledge
-    - idiom: Flutter / Dart
-      level: Working Knowledge
 
   interests:
     - item: Software Development
@@ -43,81 +41,71 @@ sidebar:
     - item: New Tech
 
 career-profile:
-  title: About Me
+  title: About Me (Cover Letter)
   summary: |
-    I'm passionate about building good software and working on cool side projects.
-    I have a degree in Computer Science from the Queensland University of Technology and am currently a senior software engineer at [Mantel Group](https://mantelgroup.com.au). I also founded and am the current president of [Brisbane Makerspace](https://brisbanemaker.space) - a community workshop 
-    space for people to socialise and learn about tools like 3D printers, laser cutters, and electronics.
+    I'm a senior full stack software engineer at [Mantel Group](https://mantelgroup.com.au) with a Computer Science degree from QUT and a passion for solving tricky problems and delivering value quickly. Recently, I've been working with our clients to deploy LLM and agentic AI systems within highly regulated industries including banking and healthcare.
+
+    My experience includes hands-on work with RAG techniques, embeddings/vector databases, tool/function calling, context/prompt engineering, agent orchestration, and safety/guardrails systems. I've used frameworks like Langchain, Langgraph, Langfuse, and Semantic Kernel. I'm skilled in Python, FastAPI, TypeScript and React, among other technologies. I have deployed scalable AI solutions into production with a strong focus on security fundamentals, explainability/auditing and AI safety (especially from a legal/compliance perspective).
+
+    I thrive in cross-functional environments - my venture studio experience taught me to bridge technical and business requirements while wearing multiple hats in an agile environment. I'm a confident communicator who bridges the gap between product, engineering, security, legal/privacy and operations teams.
     
-    I have a deep passion for aviation and have long aspired to work for a company like Qantas. As a proud aviation geek and frequent traveller, I'm fascinated by complex systems that keep commercial aviation running. I am a licensed drone pilot (RePL and AROC) with operational experience - including airframe construction/modification, flight planning/documentation, flying, and CASA regulatory approvals. I'm familiar with the Civil Aviation and Safety Regulations (CASRs) relevant to drone operations and have even had the chance to operate an air-band radio. Whilst I haven't worked directly with CASRs relating to engine inoperative departure procedures or weight control, I am already familiarising myself.
-
-    I believe my background aligns closely with this role. I've used all of the technologies mentioned in the description (including Typescript, ReactJS, HTML/CSS, Golang, Docker, SQL, Git, etc.) to build production-grade systems before. This includes building frontend interfaces (including basic UI design), backend infrastructure & APIs, and devops systems like CI/CD pipelines with infrastructure as code. I've also worked with AWS including blue-green deployments, which I understand is a key part of the Qantas Cloud Platform.
-
-    In addition to my technical experience, I've had previous exposure to both aviation/airside environments and building software for other regulated industries like banking and healthcare. I'm a confident communicator and team player, with a track record of bridging the gap between business requirements and technical design. In my previous venture studio team, I wore many hats, which has sharpened my ability to prioritise high impact work and adapt quickly.
-
-    As a quick note: while I am currently based in Brisbane, I'm happy to travel to Mascot at my own cost for any in-person part of the hiring process (I'm always looking for an excuse to earn status credits or spend points!). I am also very open to relocating to Sydney should I be successful in this application - it's something I've been considering for a while.
+    I also have a deep passion for aviation as a licensed drone pilot (RePL) with operational experience in airside environments and CASA regulatory approvals. I'm currently taking flying lessons with an aim to get a PPL and am an avid aviation geek and frequent traveller. This passion gives me unique insights into aviation operations, safety culture, and complex regulatory environments. I am currently based in Brisbane but love to travel, and would be open to working from different offices and locations (in fact I'd love to!).
 
 education:
   - degree: Bachelor IT (Computer Science)
     university: Queensland University of Technology
-    time: 2016 - 2022
+    time: 2016 - 2021
     details: |
-      - Major in Computer Science
-      - Minor in Mobile Application Development
-      - Completed some Entrepreneurship & Law electives
+      - Major in Computer Science / Minor in mobile application development with entrepreneurship & law electives
+  - degree: RePL (Remote Pilots License)
+    university: CASA
+    time: 2017
+    details: |
+      - Type rating for piloting aircraft up to 7kg  in commercial drone operations
+  - degree: PPL (Private Pilots License)
+    university: Redcliffe Aerodrome
+    time: 2025 - Ongoing
+    details: |
+      - Currently taking flight lessons with a goal of obtaining a private pilots license in 2026.
 experiences:
   - role: Senior Software Engineer
-    time: 2022 - Current
+    time: 2022 - Current 
     company: Mantel Group, Brisbane
     details: |
-      I work as a senior software and devops engineer that has worked on everything from self-service touchscreen terminals, building health-tech startups, to deploying AI in a highly regulated banking environment. The first half of my time with Mantel was spent working with startup founders in our Venture Studio, before transitioning into a more traditional consulting engineer role.
-        - Worked with large, highly regulated companies like ANZ and Entain
-        - Vue.js / ReactJS / Tailwind / MaterialUI / Similar
-        - HTML / CSS / SASS
-        - TypeScript / Node.js / Golang (limited) / Python / C#
-        - AWS / GCP Cloud Platforms
-        - API Frameworks like Django
-        - SQL / GraphQL / Similar
-        - Dev Ops, CI/CD Systems & Docker etc.
-        - OpenTelemetry & Observability tools
-        - Git / Jira / Confluence / Notion
-        - Flutter / Dart
+      I work as a senior software engineer on projects ranging from touchscreen kiosks, health-tech startups, to generative AI in highly regulated banking environments. Recently, I've been helping our clients build safe, production ready AI systems at scale. A big part of my role as a consultant is helping to uplift our clients capabilities and engineering practices, including helping them understand MLOps/LLMops best practices.
+        - Worked with large, highly regulated companies like CBA, ANZ and health tech
+        - AI: Langchain, Langgraph, Langfuse, Semantic Kernel, embeddings/vector DBs, prompt/context engineering, guardrails & safety/eval systems
+        - Frontend: Vue.js, ReactJS, HTML/CSS/SASS, Tailwind, MaterialUI
+        - Backend: Python, TypeScript, Node.js, C#, Golang, Django, FastAPI, Express
+        - Cloud & DevOps: AWS, GCP, Docker, CI/CD Systems, OpenTelemetry
+        - Data: SQL, GraphQL, Databases
+        - Tools: Git, Jira, Confluence, Notion, Sentry
   - role: Software & Devops Engineer
     time: 2021 - 2022
     company: Icon Technology Studio, Brisbane
     details: |
-      I was as a backend software and devops engineer across a wide range of client projects, including spotify and salesforce.
-        - Google Cloud Platform
-        - Node.js / TypeScript / JavaScript / Python
-        - React (beginner level) / Vue.js
-        - Firebase and Cloud Functions
-        - Dev Ops, CI/CD Systems & Docker etc.
+      I was a backend software and devops engineer across a wide range of client projects, including Spotify and Salesforce.
+        - Backend: Node.js, TypeScript, JavaScript, Python
+        - Frontend: ReactJS, Vue.js
+        - Cloud & DevOps: GCP, Firebase, Cloud Functions, CI/CD Systems, Docker
   - role: Software Engineer
     time: 2020 - 2021
     company: My Parcel Locker / Smarte, Brisbane
     details: |
       I was part of the software engineering team responsible for developing our user-facing online portal,
-      kiosk interface and back-end systems to support our various parcel locker products. 
-        - Vue.js
-        - Node.js / TypeScript
-        - Electron
-        - HTML & CSS
-        - Google Cloud Platform
-        - Webpack and Babel
-        - Dev Ops, Docker & Sentry
+      kiosk interface and back-end systems to support our various parcel locker products.
+        - Frontend: Vue.js, Electron
+        - Backend: Node.js, TypeScript
+        - Cloud & DevOps: GCP, Docker, Sentry, Webpack, Babel
   - role: Software Engineer
     time: 2018 - 2020
     company: National Drones, Brisbane
     details: |
-      I was in charge of managing our software engineering team. I wrote code, managed dev ops,
-      architected new features and led the software team for National Drones' online data visualisation platform.
-        - Python 3 & Django
-        - Vue.js
-        - HTML & CSS
-        - Javascript
-        - AWS
-        - Webpack and Babel
-        - Dev Ops & Docker
+      Starting as a contractor, I grew and managed our small software engineering team. I wrote code, managed dev ops,
+      designed new features and led the software team for an online drone data visualisation platform.
+        - Backend: Python 3, Django
+        - Frontend: Vue.js, HTML/CSS, JavaScript
+        - Cloud & DevOps: AWS, Docker, Webpack, Babel
   # - role: Junior Software Developer
   #   time: 2017 - 2018
   #   company: Fabric Corp, Brisbane
@@ -126,56 +114,41 @@ experiences:
   #       - Node.js
   #       - Burpsuite
 volunteering:
-  - role: President & Head Maker
+  - role: President & Head Maker, Infrastructure Leader
     time: 2021 - Current
     company: Brisbane Makerspace, Brisbane
     details: |
-      I help run a local not-for-profit called Brisbane Makerspace (officially incorporated as Meanjin Makerspace). I am responsible for the day to day operations, 
-      running workshops, maintaining and improving our digital infrastructure (swipe system, member portal, website etc.) etc.
-        - Setup and maintain networking/internet infrastructure
-        - Maintain digital infrastructure (membership portal/wiki/website etc.)
-        - Vue.js / HTML / CSS
-        - Node.js / TypeScript / JavaScript / Python / Micropython / Electronics Development
-        - Dev Ops, Docker, Cloudflare
-  - role: Treasurer and Infrastructure Leader
-    time: 2016 - 2021
-    company: HSBNE Inc., Brisbane
-    details: |
-      I have previously been the association's appointed treasurer and infrastructure team leader. I was responsible for developing a new membership portal, access system, and billing system from scratch.
-        - Managed association finances
-        - Maintain existing digital infrastructure
-        - Develop new digital infrastructure
-  - role: President and Vice President
-    time: 2016 - 2019
-    company: Code Network, Brisbane
-    details: |
-      I helped organise one of Brisbane's largest tech clubs and was responsible for everything running smoothly.
-        - Ran hackathons
-        - Negotiated sponsorship deals
-        - Facilitated community engagement
-        - Ran workshops
+      I founded and help run a local not-for-profit called Brisbane Makerspace (officially incorporated as Meanjin Makerspace). I am responsible for day to day operations, running workshops, and maintaining our digital infrastructure including the swipe system, member portal, and website. I setup and maintain the networking/internet infrastructure using Docker, Cloudflare, and various electronics. Tech stack includes Vue.js, Node.js, TypeScript, Python, and Micropython.
+  # - role: Treasurer, Infrastructure Leader
+  #   time: 2016 - 2021
+  #   company: HSBNE Inc., Brisbane
+  #   details: |
+  #     I was the association's appointed treasurer and infrastructure team leader, responsible for managing finances and developing a new membership portal, access system, and billing system from scratch while maintaining existing digital infrastructure.
+  # - role: President, Vice President
+  #   time: 2016 - 2019
+  #   company: Code Network, Brisbane
+  #   details: |
+  #     I helped organise one of Brisbane's largest University (QUT) tech clubs, running hackathons and workshops, negotiating sponsorship deals, and facilitating community engagement.
 projects:
   title: Projects
   intro: I'm passionate about open-source software and love contributing to the community. You can find various projects of mine on my GitHub account, but the most important one is MemberMatters below.
   assignments:
-    - title: Member Matters
+    - title: Member Matters (GitHub Link)
       link: "https://github.com/membermatters/MemberMatters/"
       tagline: |
-        As part of my volunteer work with Brisbane Makerspace, I developed an open-source membership portal. 
+        As part of my volunteer work with Brisbane Makerspace (details below), I developed an open-source membership portal. 
         This is currently responsible for managing hundreds of members, the swipe card access system, swipe card tool interlock system,
-        membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases. It's also available in several languages and used by many similar groups around the world to manager their communities.
+        membership invoices and payments, and our digital currency "Spacebucks" used for vending machines and purchases. It's also available in several languages and used by similar groups all around the world.
 
-skills:
-  title: Skills &amp; Proficiencies
-  experienced: |
-    Node.js, TypeScript, Python 3, Vue.js, ReactJS, HTML/CSS, MaterialUI, Tailwind, Git, Linux, Docker, Dev Ops (including CI/CD Systems, infrastructure as code etc.), Cloudflare, Sentry, OpenTelemetry and similar technologies
-  workingKnowledge: |
-    Golang, C#, dotnet core, Arduino (C++)
-  familiar: |
-    Webpack, Babel, SQL, php
+# skills:
+#   title: Skills &amp; Proficiencies
+#   experienced: |
+#     Vue.js, ReactJS, HTML/CSS, SASS, Tailwind, MaterialUI, Electron, Node.js, TypeScript, Python 3, Django, FastAPI, Express, JavaScript, AWS, GCP, Docker, CI/CD pipelines, infrastructure as code, blue-green deployments, SQL, GraphQL, Firebase, Cloud Functions, Git, OpenTelemetry, Sentry, Webpack, Babel, etc.
+#   workingKnowledge: |
+#     Golang, C#, dotnet core, Flutter, Dart, Arduino (C++), Redis, PostgreSQL, Kubernetes, Terraform, GitHub Actions, Pytest, Linux system administration, etc.
 
 footer: >
-  Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. Print this page and select PDF for a print-friendly view.
+  Made with <i class="fas fa-heart"></i> by Jaimyn Mayer. To download, print this page and select PDF for an A4 / print-friendly view.
 
 pdf_footer: >
-  An up to date web version of this resume is available on my website at <a href="https://cv.jaimyn.dev">cv.jaimyn.dev</a>.
+  Generated from my resume website at <a href="https://resume.jaimyn.dev">resume.jaimyn.dev</a>, where you can find the latest version.
